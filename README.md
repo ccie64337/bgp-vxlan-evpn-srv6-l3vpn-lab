@@ -45,6 +45,58 @@ SPN21
 - **PE11 locator:** `FC00:11::/48`
 - **PE21 locator:** `FC00:21::/48`
 
+## Design idea
+
+DC01 and DC02 remain independent EVPN/VXLAN fabrics. There is no MSD fabric
+and no DCI.
+
+- **EVPN/VXLAN** provides the DC tenant edge.
+- **BL11/BL21** are the border leaves and SRv6 handoff points.
+- **PE11/PE21** are the SRv6 L3VPN WAN edges.
+- **P11/P12** provide SRv6 transit.
+- The tenant stays in the same **PROD VRF** with the same **L3 VNI 50001**
+  across both fabrics.
+- No endpoint re-addressing and no separate MSD/DCI layer are required.
+
+## EVPN-to-SRv6 handoff
+
+| Function | DC01 | DC02 |
+|---|---|---|
+| EVPN/VXLAN border | BL11 | BL21 |
+| SRv6 WAN edge | PE11 | PE21 |
+| SRv6 transit | P11 / P12 | P11 / P12 |
+| DC locator | `FC00:31:1::/64` | `FC00:41:1::/64` |
+| PE locator | `FC00:11::/48` | `FC00:21::/48` |
+| Tenant VRF / VNI | `PROD` / `50001` | `PROD` / `50001` |
+
+BL11 maps the local EVPN/VXLAN PROD tenant into an SRv6 L3VPN handoff toward
+PE11. BL21 performs the same function toward PE21. The WAN carries the tenant
+as an SRv6 L3VPN, while P11/P12 only provide locator reachability and SRv6
+transport.
+
+The handoff is per-VRF at the BL/PE boundary, not a stretched EVPN fabric and
+not a Multi-Site gateway.
+
+## Seamless integration
+
+The same tenant appears on both sides:
+
+```text
+Same PROD VRF
+Same L3 VNI 50001
+Same endpoint subnets and gateways
+EVPN/VXLAN at the DC edges
+SRv6 L3VPN across the WAN
+```
+
+This is what makes the integration seamless:
+
+- EP11/EP12 keep their original `10.10.10.x` addressing and gateway.
+- EP21/EP22 keep their original `10.20.10.x` addressing and gateway.
+- The EVPN/VXLAN edge and SRv6 WAN are joined at BL/PE without re-IP or a
+  separate tenant gateway.
+- The return path is symmetric.
+
 ## Platforms and versions
 
 | Platform | Devices in lab | Version |

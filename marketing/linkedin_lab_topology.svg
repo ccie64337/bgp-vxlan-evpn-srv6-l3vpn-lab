@@ -33,8 +33,8 @@
 
 <!-- header -->
 <rect x="42" y="38" width="6" height="48" rx="3" fill="#fbbf24"/>
-<text x="62" y="60" font-size="29" font-weight="800" fill="url(#title)" letter-spacing="0.2">BGP VXLAN EVPN  →  SRv6 L3VPN</text>
-<text x="62" y="84" font-size="13.5" fill="#8aa4bf">Seamless DC-to-DC integration across standalone EVPN/VXLAN fabrics and an SRv6 WAN</text>
+<text x="62" y="60" font-size="31" font-weight="800" fill="url(#title)" letter-spacing="0.1">Two fabrics. One tenant.</text>
+<text x="62" y="85" font-size="12.5" fill="#8aa4bf">BGP VXLAN EVPN  →  SRv6 L3VPN  ·  seamless DC-to-DC integration</text>
 
 <g filter="url(#glow)">
   <rect x="955" y="39" width="203" height="31" rx="15.5" fill="#052e1b" stroke="#34d399" stroke-opacity=".72"/>
@@ -98,6 +98,27 @@
   <circle r="3.2" fill="#ffffff" opacity="0.95"><animateMotion dur="6s" begin="3s" repeatCount="indefinite" path="M345,515 L335,395 L225,300 L225,205 L505,235 L600,285 L695,235 L975,205 L975,300 L865,395 L845,515"/></circle>
 </g>
 
+<!-- story card -->
+<g>
+  <rect x="466" y="350" width="268" height="182" rx="13" fill="#08182a" fill-opacity="0.92" stroke="#fbbf24" stroke-opacity="0.32"/>
+  <text x="482" y="374" font-size="10" font-weight="700" fill="#fbbf24" letter-spacing="1.2">SEAMLESS PATH</text>
+  <line x1="482" y1="384" x2="718" y2="384" stroke="#fbbf24" stroke-opacity="0.22"/>
+  <line x1="486" y1="400" x2="486" y2="509" stroke="#fbbf24" stroke-opacity="0.25" stroke-dasharray="2 4"/>
+  <circle cx="486" cy="400" r="3" fill="#fbbf24"><animate attributeName="opacity" values="1;0.25;0.25;0.25;1" dur="5s" begin="0s" repeatCount="indefinite"/></circle>
+  <circle cx="486" cy="427" r="3" fill="#fbbf24"><animate attributeName="opacity" values="0.25;1;0.25;0.25;1" dur="5s" begin="0s" repeatCount="indefinite"/></circle>
+  <circle cx="486" cy="454" r="3" fill="#fbbf24"><animate attributeName="opacity" values="0.25;0.25;1;0.25;1" dur="5s" begin="0s" repeatCount="indefinite"/></circle>
+  <circle cx="486" cy="481" r="3" fill="#fbbf24"><animate attributeName="opacity" values="0.25;0.25;0.25;1;1" dur="5s" begin="0s" repeatCount="indefinite"/></circle>
+  <circle cx="486" cy="508" r="3.5" fill="#34d399" filter="url(#glow)"><animate attributeName="opacity" values="0.25;0.25;0.25;1;1" dur="5s" begin="0s" repeatCount="indefinite"/></circle>
+  <text x="500" y="404" font-size="9.5" fill="#8aa4bf"><tspan fill="#fbbf24" font-weight="700">01</tspan>  Access</text>
+  <text x="500" y="431" font-size="9.5" fill="#8aa4bf"><tspan fill="#fbbf24" font-weight="700">02</tspan>  EVPN / VXLAN</text>
+  <text x="500" y="458" font-size="9.5" fill="#8aa4bf"><tspan fill="#fbbf24" font-weight="700">03</tspan>  SRv6 L3VPN</text>
+  <text x="500" y="485" font-size="9.5" fill="#8aa4bf"><tspan fill="#fbbf24" font-weight="700">04</tspan>  EVPN / VXLAN</text>
+  <text x="500" y="512" font-size="9.5" fill="#bbf7d0"><tspan fill="#34d399" font-weight="700">05</tspan>  0% loss validated</text>
+  <text x="718" y="404" font-size="8.5" text-anchor="end" fill="#5f7f9e">2301 / 2311</text>
+  <text x="718" y="431" font-size="8.5" text-anchor="end" fill="#5f7f9e">DC edge</text>
+  <text x="718" y="458" font-size="8.5" text-anchor="end" fill="#5f7f9e">WAN</text>
+  <text x="718" y="485" font-size="8.5" text-anchor="end" fill="#5f7f9e">DC edge</text>
+</g>
 <!-- nodes -->
 <g class="node">
   <rect x="171.0" y="185.0" width="108" height="40" rx="9" fill="#0b1c30" stroke="#38bdf8" stroke-width="1.5">
@@ -224,6 +245,6 @@
 <g>
   <rect x="42" y="586" width="1116" height="26" rx="13" fill="#071a2b" stroke="#1e3a5f"/>
   <circle cx="58" cy="599" r="4" fill="#fbbf24"/>
-  <text x="70" y="603" font-size="10.5" fill="#8aa4bf">PROD VRF 50001  ·  L3 VNI 50001  ·  EP11 10.10.10.11  ↔  EP22 10.20.10.22  ·  EP12 10.10.10.12  ↔  EP21 10.20.10.21</text>
+  <text x="70" y="603" font-size="10.5" fill="#8aa4bf">PROD VRF 50001  ·  VNI 50001  ·  0% loss: EP11 ↔ EP22  ·  EP12 ↔ EP21</text>
 </g>
 </svg>

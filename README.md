@@ -63,6 +63,11 @@ EP21 ↔ EP11 : 0% loss
 EP22 ↔ EP11 : 0% loss
 ```
 
+## LinkedIn animation
+
+Animated topology: [linkedin_lab_topology.gif](marketing/linkedin_lab_topology.gif)  
+Source SVG: [linkedin_lab_topology.svg](marketing/linkedin_lab_topology.svg)
+
 ## Documentation
 
 - [Architecture](docs/architecture.md)
@@ -82,6 +87,7 @@ EP22 ↔ EP11 : 0% loss
 │   ├── iosxe/         # PE11/PE21, P11/P12
 │   └── hosts/         # EP11/EP12/EP21/EP22
 ├── ndfc/              # sanitized NDFC fabric/VRF/network exports
+├── marketing/         # LinkedIn animated topology (SVG/GIF)
 └── docs/
 ```
 

@@ -1,0 +1,64 @@
+[
+  {
+    "networkName": "PROD-NET",
+    "lanAttachList": [
+      {
+        "networkName": "PROD-NET",
+        "displayName": "PROD-NET",
+        "switchName": "LF12",
+        "switchRole": "leaf",
+        "fabricName": "DC01",
+        "lanAttachState": "DEPLOYED",
+        "isLanAttached": true,
+        "portNames": "Ethernet1/1",
+        "switchSerialNo": "9ZXKJ88WYEO",
+        "peerSerialNo": null,
+        "switchDbId": 594000,
+        "ipAddress": "10.0.0.12",
+        "networkId": 30001,
+        "vlanId": 2301,
+        "instanceValues": "{\"isVPC\":\"false\"}",
+        "entityName": "PROD-NET",
+        "interfaceGroups": null
+      },
+      {
+        "networkName": "PROD-NET",
+        "displayName": "PROD-NET",
+        "switchName": "BL11",
+        "switchRole": "border",
+        "fabricName": "DC01",
+        "lanAttachState": "DEPLOYED",
+        "isLanAttached": true,
+        "portNames": "",
+        "switchSerialNo": "9MI4E95FYN3",
+        "peerSerialNo": null,
+        "switchDbId": 594040,
+        "ipAddress": "10.0.0.13",
+        "networkId": 30001,
+        "vlanId": 2301,
+        "instanceValues": "{\"isVPC\":\"false\",\"isAciNxChild\":\"false\"}",
+        "entityName": "PROD-NET",
+        "interfaceGroups": null
+      },
+      {
+        "networkName": "PROD-NET",
+        "displayName": "PROD-NET",
+        "switchName": "LF11",
+        "switchRole": "leaf",
+        "fabricName": "DC01",
+        "lanAttachState": "DEPLOYED",
+        "isLanAttached": true,
+        "portNames": "Ethernet1/1",
+        "switchSerialNo": "9IATLI8XQVJ",
+        "peerSerialNo": null,
+        "switchDbId": 592960,
+        "ipAddress": "10.0.0.11",
+        "networkId": 30001,
+        "vlanId": 2301,
+        "instanceValues": "{\"isVPC\":\"false\"}",
+        "entityName": "PROD-NET",
+        "interfaceGroups": null
+      }
+    ]
+  }
+]

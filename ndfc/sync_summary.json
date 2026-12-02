@@ -1,0 +1,116 @@
+{
+  "capturedAt": "2026-12-02T16:14:07.479494Z",
+  "switches": {
+    "BL11": {
+      "fabric": "DC01",
+      "serialNumber": "9MI4E95FYN3",
+      "pendingCount": 0,
+      "pending": [],
+      "diffOps": {
+        "EQUAL": 296
+      }
+    },
+    "BL21": {
+      "fabric": "DC02",
+      "serialNumber": "9VLPEGIJPJ4",
+      "pendingCount": 0,
+      "pending": [],
+      "diffOps": {
+        "EQUAL": 298
+      }
+    },
+    "LF11": {
+      "fabric": "DC01",
+      "serialNumber": "9IATLI8XQVJ",
+      "pendingCount": 11,
+      "pending": [
+        "interface ethernet1/1",
+        "  switchport",
+        "  switchport mode access",
+        "  mtu 9216",
+        "  spanning-tree port type edge",
+        "  switchport access vlan 2301",
+        "  no shutdown",
+        "  switchport trunk allowed vlan 1-4094",
+        "  no switchport trunk allowed vlan",
+        "  no switchport trunk native vlan",
+        "configure terminal"
+      ],
+      "diffOps": {
+        "EQUAL": 579,
+        "INSERT": 6
+      }
+    },
+    "LF12": {
+      "fabric": "DC01",
+      "serialNumber": "9ZXKJ88WYEO",
+      "pendingCount": 0,
+      "pending": [],
+      "diffOps": {
+        "EQUAL": 582
+      }
+    },
+    "LF21": {
+      "fabric": "DC02",
+      "serialNumber": "9V0S60GCZS8",
+      "pendingCount": 11,
+      "pending": [
+        "interface ethernet1/1",
+        "  switchport trunk allowed vlan 1-4094",
+        "  switchport",
+        "  switchport mode access",
+        "  mtu 9216",
+        "  spanning-tree port type edge",
+        "  switchport access vlan 2311",
+        "  no shutdown",
+        "  no switchport trunk allowed vlan",
+        "  no switchport trunk native vlan",
+        "configure terminal"
+      ],
+      "diffOps": {
+        "EQUAL": 579,
+        "INSERT": 6
+      }
+    },
+    "LF22": {
+      "fabric": "DC02",
+      "serialNumber": "9WNK0K808C1",
+      "pendingCount": 11,
+      "pending": [
+        "interface ethernet1/2",
+        "  switchport",
+        "  switchport mode access",
+        "  mtu 9216",
+        "  spanning-tree port type edge",
+        "  switchport access vlan 2311",
+        "  no shutdown",
+        "  switchport trunk allowed vlan 1-4094",
+        "  no switchport trunk allowed vlan",
+        "  no switchport trunk native vlan",
+        "configure terminal"
+      ],
+      "diffOps": {
+        "EQUAL": 579,
+        "INSERT": 6
+      }
+    },
+    "SPN11": {
+      "fabric": "DC01",
+      "serialNumber": "9NKKHMSEGMS",
+      "pendingCount": 0,
+      "pending": [],
+      "diffOps": {
+        "EQUAL": 349
+      }
+    },
+    "SPN21": {
+      "fabric": "DC02",
+      "serialNumber": "9ECZAB9FAOV",
+      "pendingCount": 0,
+      "pending": [],
+      "diffOps": {
+        "EQUAL": 348
+      }
+    }
+  }
+}

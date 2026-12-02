@@ -1,0 +1,52 @@
+[
+  {
+    "vrfName": "PROD",
+    "lanAttachList": [
+      {
+        "vrfName": "PROD",
+        "switchName": "LF12",
+        "lanAttachState": "DEPLOYED",
+        "isLanAttached": true,
+        "switchSerialNo": "9ZXKJ88WYEO",
+        "peerSerialNo": null,
+        "switchRole": "leaf",
+        "fabricName": "DC01",
+        "ipAddress": "10.0.0.12",
+        "instanceValues": "{\"deviceSupportL3VniNoVlan\":\"false\"}",
+        "vlanId": 2001,
+        "vrfId": 50001,
+        "entityName": "PROD"
+      },
+      {
+        "vrfName": "PROD",
+        "switchName": "BL11",
+        "lanAttachState": "DEPLOYED",
+        "isLanAttached": true,
+        "switchSerialNo": "9MI4E95FYN3",
+        "peerSerialNo": null,
+        "switchRole": "border",
+        "fabricName": "DC01",
+        "ipAddress": "10.0.0.13",
+        "instanceValues": "{\"deviceSupportL3VniNoVlan\":\"false\"}",
+        "vlanId": 2001,
+        "vrfId": 50001,
+        "entityName": "PROD"
+      },
+      {
+        "vrfName": "PROD",
+        "switchName": "LF11",
+        "lanAttachState": "DEPLOYED",
+        "isLanAttached": true,
+        "switchSerialNo": "9IATLI8XQVJ",
+        "peerSerialNo": null,
+        "switchRole": "leaf",
+        "fabricName": "DC01",
+        "ipAddress": "10.0.0.11",
+        "instanceValues": "{\"deviceSupportL3VniNoVlan\":\"false\"}",
+        "vlanId": 2001,
+        "vrfId": 50001,
+        "entityName": "PROD"
+      }
+    ]
+  }
+]

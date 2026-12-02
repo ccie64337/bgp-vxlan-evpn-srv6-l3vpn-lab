@@ -1,0 +1,22 @@
+hostname
+
+EP12
+root@linux-host:~# ip -4 addr show eth0
+
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    altname enp0s3
+    altname ens3
+    inet 10.10.10.12/24 brd 10.10.10.255 scope global eth0
+       valid_lft forever preferred_lft forever
+root@linux-host:~# ip route
+
+default via 10.10.10.254 dev eth0 
+10.10.10.0/24 dev eth0 proto kernel scope link src 10.10.10.12 
+root@linux-host:~# cat /etc/hosts
+
+127.0.0.1	localhost
+::1		localhost ip6-localhost ip6-loopback
+ff02::1		ip6-allnodes
+ff02::2		ip6-allrouters
+
+root@linux-host:~# 

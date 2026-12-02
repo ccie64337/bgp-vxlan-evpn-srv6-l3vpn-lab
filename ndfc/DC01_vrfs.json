@@ -1,0 +1,18 @@
+[
+  {
+    "fabric": "DC01",
+    "vrfName": "PROD",
+    "enforce": null,
+    "defaultSGTag": null,
+    "vrfTemplate": "Default_VRF_Universal",
+    "vrfExtensionTemplate": "Default_VRF_Extension_Universal",
+    "vrfTemplateConfig": "{\"advertiseDefaultRouteFlag\":\"false\",\"routeTargetImport\":\"65000:50001,65100:50001\",\"vrfVlanId\":\"2001\",\"isRPExternal\":\"false\",\"bgpLogNeighborChange\":\"false\",\"vrfDescription\":\"Stretched production tenant\",\"isV6RPExternal\":\"false\",\"disableRtAuto\":\"true\",\"bgpAsOverride\":\"false\",\"vrfSegmentId\":\"50001\",\"bgpDisablePeerAsCheck\":\"false\",\"routeTargetExport\":\"65000:50001\",\"trmV6Enabled\":\"false\",\"bgpAllowAsInNum\":\"3\",\"dsVni\":\"\",\"ipv6MulticastGroup\":\"\",\"ENABLE_NETFLOW\":\"false\",\"configureStaticDefaultRouteFlag\":\"false\",\"trmBGWMSiteEnabled\":\"false\",\"mvpnInterAs\":\"false\",\"nveId\":\"1\",\"enableL3VniNoVlan\":\"false\",\"routeTargetExportEvpn\":\"65000:50001\",\"bgpSoftReconfigAlways\":\"false\",\"vrfType\":\"vxlanIbgp\",\"bgpAllowAsIn\":\"false\",\"NETFLOW_MONITOR\":\"\",\"bgpPassword\":\"\",\"isV6RPAbsent\":\"false\",\"multicastGroup\":\"\",\"isRPAbsent\":\"false\",\"advertiseHostRouteFlag\":\"true\",\"trmEnabled\":\"false\",\"asn\":\"65001\",\"enableBgpBestPathEcmp\":\"false\",\"vrfName\":\"PROD\",\"routeTargetImportEvpn\":\"65000:50001,65100:50001\"}",
+    "tenantName": "",
+    "id": 68,
+    "vrfId": 50001,
+    "serviceVrfTemplate": null,
+    "source": null,
+    "vrfStatus": "DEPLOYED",
+    "hierarchicalKey": "DC01"
+  }
+]

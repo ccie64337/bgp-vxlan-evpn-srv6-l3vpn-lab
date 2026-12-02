@@ -45,6 +45,16 @@ SPN21
 - **PE11 locator:** `FC00:11::/48`
 - **PE21 locator:** `FC00:21::/48`
 
+## Platforms and versions
+
+| Platform | Devices in lab | Version |
+|---|---|---|
+| Cisco Nexus 9000v | SPN11/SPN21, LF11/LF12/LF21/LF22, BL11/BL21 | NX-OS 10.6(3) |
+| Cisco Catalyst 8000V | PE11/PE21, P11/P12 | IOS-XE 26.2 |
+| EVE-NG Linux host | EP11/EP12/EP21/EP22 | Debian GNU/Linux 12 (bookworm) |
+| Cisco Nexus Dashboard / NDFC | Lab controller `10.0.0.40` | NDFC 12.5 |
+| EVE-NG | Lab server | 7.4.0-2-PRO |
+
 ## Hosts
 
 | Host | IP | Gateway | Leaf / port | VLAN |

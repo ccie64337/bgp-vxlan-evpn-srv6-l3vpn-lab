@@ -68,6 +68,16 @@ EP22 ↔ EP11 : 0% loss
 Animated topology: [linkedin_lab_topology.gif](marketing/linkedin_lab_topology.gif)  
 Source SVG: [linkedin_lab_topology.svg](marketing/linkedin_lab_topology.svg)
 
+## NDFC freeform configuration
+
+BL11/BL21 freeform policy bodies:
+
+- [`ndfc/freeform/BL11.cfg`](ndfc/freeform/BL11.cfg)
+- [`ndfc/freeform/BL21.cfg`](ndfc/freeform/BL21.cfg)
+
+How to find and import them in NDFC:
+[NDFC freeform import](ndfc/FREEFORM_IMPORT.md).
+
 ## Documentation
 
 - [Architecture](docs/architecture.md)
@@ -86,7 +96,7 @@ Source SVG: [linkedin_lab_topology.svg](marketing/linkedin_lab_topology.svg)
 │   ├── nxos/          # SPN, LF, BL
 │   ├── iosxe/         # PE11/PE21, P11/P12
 │   └── hosts/         # EP11/EP12/EP21/EP22
-├── ndfc/              # sanitized NDFC fabric/VRF/network exports
+├── ndfc/              # NDFC exports + BL freeform configs
 ├── marketing/         # LinkedIn animated topology (SVG/GIF)
 └── docs/
 ```

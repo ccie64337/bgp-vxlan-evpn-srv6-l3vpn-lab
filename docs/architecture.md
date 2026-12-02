@@ -25,9 +25,7 @@ BL11 ─ PE11 ─ P11/P12 ─ PE21 ─ BL21
 - PE11 locator: `FC00:11::/48`
 - PE21 locator: `FC00:21::/48`
 
-The remote BL locator prefixes are advertised through IS-IS after the
-static-to-IS-IS conversion. BL11/BL21 retain a local `/48` static route toward
-the SRv6 SID because the BL-PE link is outside IS-IS.
+Remote BL locator prefixes are reachable through IS-IS across the WAN.
 
 ## Seamless path
 

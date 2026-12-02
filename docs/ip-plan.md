@@ -52,14 +52,3 @@ P11/P12 use IS-IS CORE and do not need a tenant BGP ASN.
 | BL21 | `FC00:41:1::/64` |
 | PE11 | `FC00:11::/48` |
 | PE21 | `FC00:21::/48` |
-
-## BL static locator routes
-
-```text
-BL11: ipv6 route FC00:41:1::/48 2001:db8:14::2
-BL21: ipv6 route FC00:31:1::/48 2001:db8:24::2
-```
-
-These `/48` routes are required for the remote SRv6 SID. The actual locator
-prefix is `/64`; the `/48` static is retained because the BL-PE link is not in
-the IS-IS domain.

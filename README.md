@@ -63,23 +63,10 @@ EP21 ↔ EP11 : 0% loss
 EP22 ↔ EP11 : 0% loss
 ```
 
-NDFC BL status:
-
-```text
-BL11 pendingConfig = 0, diff = 296 EQUAL
-BL21 pendingConfig = 0, diff = 298 EQUAL
-```
-
-The leaf access ports still show a small NDFC access-policy normalization delta
-(`pendingConfig = 11` on LF11/LF21/LF22), but the access VLANs are correct and
-the endpoint data plane is validated. See [NDFC notes](ndfc/README.md).
-
-## Key changes documented here
+## Documentation
 
 - [Architecture](docs/architecture.md)
 - [IP plan](docs/ip-plan.md)
-- [IS-IS locator conversion](docs/isis-srv6-conversion.md)
-- [BL cleanup via NDFC freeform](docs/bl-cleanup.md)
 - [Validation](docs/validation.md)
 - [NDFC exports](ndfc/README.md)
 
@@ -94,7 +81,7 @@ the endpoint data plane is validated. See [NDFC notes](ndfc/README.md).
 │   ├── nxos/          # SPN, LF, BL
 │   ├── iosxe/         # PE11/PE21, P11/P12
 │   └── hosts/         # EP11/EP12/EP21/EP22
-├── ndfc/              # sanitized NDFC fabric/VRF/network/policy exports
+├── ndfc/              # sanitized NDFC fabric/VRF/network exports
 └── docs/
 ```
 

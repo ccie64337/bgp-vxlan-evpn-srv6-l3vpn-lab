@@ -89,8 +89,7 @@ the endpoint data plane is validated. See [NDFC notes](ndfc/README.md).
 .
 ├── README.md
 ├── topology/
-│   ├── topology.png
-│   └── BGP_VXLAN_EVPN_1795427500574.unl
+│   └── topology.png
 ├── configs/
 │   ├── nxos/          # SPN, LF, BL
 │   ├── iosxe/         # PE11/PE21, P11/P12

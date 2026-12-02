@@ -1,16 +1,19 @@
-# LinkedIn animation
+# LinkedIn topology
 
-Animated topology for a LinkedIn post.
+Official Cisco 19 stencil topology, rendered from draw.io.
 
+- `linkedin_lab_topology.drawio` — editable draw.io source using
+  `mxgraph.cisco19.rect` with `prIcon`
 - `linkedin_lab_topology.gif` — 1200×627, 30 frames, 6-second loop
-- `linkedin_lab_topology.svg` — animated SVG source
+- `linkedin_lab_topology.svg` — animated SVG wrapper
 - `linkedin_lab_topology.png` — static preview
 
-The animation shows the seamless path:
+Icons used:
 
 ```text
-EP11/EP12 → LF → SPN → BL11 → PE11 → P11/P12 → PE21 → BL21 → SPN → LF → EP21/EP22
+nexus_9300   → Nexus 9000v switches
+router       → Catalyst 8000V routers
+workstation  → Linux endpoints
 ```
 
-The GIF is sized for LinkedIn's recommended landscape post image
-(1200×627).
+The GIF is sized for LinkedIn landscape posts.

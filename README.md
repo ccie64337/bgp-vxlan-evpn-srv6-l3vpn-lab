@@ -128,7 +128,8 @@ EP22 ↔ EP11 : 0% loss
 ## LinkedIn animation
 
 Animated topology: [linkedin_lab_topology.gif](marketing/linkedin_lab_topology.gif)  
-Source SVG: [linkedin_lab_topology.svg](marketing/linkedin_lab_topology.svg)
+draw.io source: [linkedin_lab_topology.drawio](marketing/linkedin_lab_topology.drawio)  
+Animated SVG: [linkedin_lab_topology.svg](marketing/linkedin_lab_topology.svg)
 
 ## NDFC freeform configuration
 

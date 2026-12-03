@@ -27,6 +27,7 @@ sp      → lavender
 server  → coral
 ```
 
-The Cisco stencils are unfilled outlines. The server stencil uses a taller cell
-so the official server shape is not compressed. The packet dots follow the
-rendered edge paths, not hand-coded node coordinates.
+The Cisco stencils are unfilled outlines. Packet colour is cyan on the DC side
+and gold inside the SRv6 WAN. On the BL11→PE11 handoff the packet changes
+cyan→gold; on the PE21→BL21 return it changes gold→cyan. The server stencil
+uses a taller cell so the official server shape is not compressed.

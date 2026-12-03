@@ -97,6 +97,53 @@ This is what makes the integration seamless:
   separate tenant gateway.
 - The return path is symmetric.
 
+### NX-OS seamless integration feature
+
+NX-OS implements the handoff at the border leaf with its seamless
+EVPN/VXLAN-to-SRv6 integration. The tenant stays in one VRF while the border
+leaf maps EVPN/VXLAN tenant routes into an SRv6 L3VPN. No MSD, DCI, or second
+tenant gateway is introduced.
+
+The relevant NX-OS behavior on BL11/BL21 is:
+
+- `feature srv6` enables SRv6.
+- The SRv6 locator is defined under `segment-routing srv6` and uses the
+  loopback1 address:
+  - BL11: `FC00:31:1::/64`
+  - BL21: `FC00:41:1::/64`
+- BGP enables `segment-routing srv6` with `alloc mode per-vrf`, so the PROD
+  VRF receives its own SRv6 SID allocation.
+- The border leaf re-originates local EVPN routes into VPNv4/VPNv6 with
+  `import l2vpn evpn ... reoriginate`.
+- The `EVPN-REORIG` route-map rewrites the WAN route target to
+  `65100:50001`.
+- `next-hop-self` toward PE11/PE21 makes the border leaf the SRv6 next hop
+  for the re-originated tenant routes.
+
+The control plane is deliberately split into two domains:
+
+```text
+DC01/DC02:  EVPN/VXLAN
+WAN:        BGP VPNv4/VPNv6 over SRv6
+```
+
+In the data plane, the border leaf removes the local VXLAN encapsulation,
+performs the PROD VRF lookup, and hands the tenant packet into the SRv6
+L3VPN. The WAN routers forward SRv6; they do not carry tenant EVPN MAC/IP
+state. At the remote border leaf, the process reverses and the packet enters
+the remote VXLAN L3 VNI.
+
+This is a per-VRF L3 handoff, not a stretched EVPN fabric:
+
+- EVPN state is not extended across the WAN.
+- VXLAN is not carried over SRv6.
+- The WAN is not an MSD or DCI.
+- Endpoint addressing, gateways, and VNI `50001` remain unchanged.
+
+The deployed configuration is in
+[BL11.cfg](configs/nxos/BL11.cfg) and
+[BL21.cfg](configs/nxos/BL21.cfg).
+
 ## Platforms and versions
 
 | Platform | Devices in lab | Version |

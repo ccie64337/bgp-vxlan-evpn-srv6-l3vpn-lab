@@ -1,6 +1,6 @@
 # LinkedIn topology
 
-EVE-NG-style dark lab canvas with a faint topology grid.
+EVE-NG-style dark lab canvas with separate DC01, WAN, and DC02 blocks.
 
 - `linkedin_lab_topology.drawio` — editable draw.io source using
   `mxgraph.cisco19.rect` with `prIcon`
@@ -17,6 +17,16 @@ router       → Catalyst 8000V routers
 server       → Linux server endpoints
 ```
 
-The Cisco stencils use neutral white/black rendering without colored fills or
-extra border containers. The packet dots are placed on the rendered edge paths
-rather than on hand-coded node coordinates.
+Role colors:
+
+```text
+border  → amber
+spine   → blue
+leaf    → green
+sp      → violet
+server  → rose
+```
+
+The server stencil uses a taller cell so the official server shape is not
+compressed. The packet dots follow the rendered edge paths, not hand-coded
+node coordinates.

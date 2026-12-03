@@ -20,13 +20,13 @@ server       → Linux server endpoints
 Role colors:
 
 ```text
-border  → amber
-spine   → blue
-leaf    → green
-sp      → violet
-server  → rose
+border  → gold
+spine   → cyan
+leaf    → lime
+sp      → lavender
+server  → coral
 ```
 
-The server stencil uses a taller cell so the official server shape is not
-compressed. The packet dots follow the rendered edge paths, not hand-coded
-node coordinates.
+The Cisco stencils are unfilled outlines. The server stencil uses a taller cell
+so the official server shape is not compressed. The packet dots follow the
+rendered edge paths, not hand-coded node coordinates.

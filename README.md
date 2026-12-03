@@ -125,11 +125,9 @@ EP21 ↔ EP11 : 0% loss
 EP22 ↔ EP11 : 0% loss
 ```
 
-## LinkedIn animation
+## Topology animation
 
-Animated topology: [linkedin_lab_topology.gif](marketing/linkedin_lab_topology.gif)  
-draw.io source: [linkedin_lab_topology.drawio](marketing/linkedin_lab_topology.drawio)  
-Animated SVG: [linkedin_lab_topology.svg](marketing/linkedin_lab_topology.svg)
+Animated topology: [topology.gif](topology/topology.gif)
 
 ## NDFC freeform configuration
 
@@ -154,13 +152,13 @@ How to find and import them in NDFC:
 .
 ├── README.md
 ├── topology/
-│   └── topology.png
+│   ├── topology.png
+│   └── topology.gif
 ├── configs/
 │   ├── nxos/          # SPN, LF, BL
 │   ├── iosxe/         # PE11/PE21, P11/P12
 │   └── hosts/         # EP11/EP12/EP21/EP22
 ├── ndfc/              # NDFC exports + BL freeform configs
-├── marketing/         # LinkedIn animated topology (SVG/GIF)
 └── docs/
 ```
 

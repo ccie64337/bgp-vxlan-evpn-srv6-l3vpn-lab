@@ -44,6 +44,19 @@ P11/P12 use IS-IS CORE and do not need a tenant BGP ASN.
 | DC2 L2 VLAN | `2311` |
 | Anycast gateway MAC | `2020.0000.00aa` |
 
+## WAN core links
+
+| Link | IPv6 subnet | Endpoints |
+|---|---|---|
+| PE11 Gi1 ↔ P11 Gi1 | `2001:DB8:101::/64` | `::1` / `::2` |
+| PE11 Gi2 ↔ P12 Gi1 | `2001:DB8:102::/64` | `::1` / `::2` |
+| PE21 Gi1 ↔ P11 Gi2 | `2001:DB8:103::/64` | `::1` / `::2` |
+| PE21 Gi2 ↔ P12 Gi2 | `2001:DB8:104::/64` | `::1` / `::2` |
+| P11 Gi3 ↔ P12 Gi3 | `2001:DB8:105::/64` | `::1` / `::2` |
+
+The P11↔P12 Gi3 link is a direct IS-IS CORE path between the two SRv6
+transit routers.
+
 ## SRv6 locators
 
 | Device | Locator |

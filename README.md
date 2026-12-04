@@ -16,7 +16,7 @@ BL11  ── EVPN/VXLAN border
    │      VNI 50001 / PROD VRF
 PE11  ── SRv6 L3VPN
    │
-P11/P12  ── SRv6 transit
+P11/P12  ── SRv6 transit + direct Gi3 link
    │
 PE21  ── SRv6 L3VPN
    │
@@ -166,10 +166,8 @@ The deployed configuration is in
 ## Validation
 
 ```text
-EP11 ↔ EP22 : 0% loss
-EP12 ↔ EP22 : 0% loss
-EP21 ↔ EP11 : 0% loss
-EP22 ↔ EP11 : 0% loss
+All endpoint pairs: 0% loss
+P11 ↔ P12 Gi3: 100% IPv6 reachability
 ```
 
 ## Topology animation

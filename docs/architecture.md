@@ -16,8 +16,13 @@ SRv6 L3VPN handoff toward PE11/PE21.
 PE11 and PE21 are the WAN edge routers. P11 and P12 provide SRv6 transit.
 
 ```text
-BL11 ─ PE11 ─ P11/P12 ─ PE21 ─ BL21
+BL11 ─ PE11 ─ P11 ── P12 ─ PE21 ─ BL21
+              └───────────────┘
 ```
+
+P11 and P12 are also connected directly on Gi3 using
+`2001:DB8:105::/64`, providing an alternate IS-IS CORE path between the two
+transit routers.
 
 - PE11 / PE21: AS 65100
 - BL11 locator: `FC00:31:1::/64`
